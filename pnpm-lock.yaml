@@ -170,11 +170,11 @@ importers:
         specifier: 3.0.1
         version: 3.0.1
       '@aws-sdk/client-ecr':
-        specifier: 3.1189.0
-        version: 3.1189.0
+        specifier: 3.1194.0
+        version: 3.1194.0
       '@aws-sdk/client-ecr-public':
-        specifier: 3.1189.0
-        version: 3.1189.0
+        specifier: 3.1194.0
+        version: 3.1194.0
     devDependencies:
       '@biomejs/biome':
         specifier: 2.6.11
@@ -215,12 +215,12 @@ packages:
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@aws-sdk/client-ecr-public@3.1189.0':
-    resolution: {integrity: sha512-NT+yBGd0/IfQFPYQPyrWXZHgCOS7qDWU/XTFaLyCZjPshocVhEWhTv9kp9u1UfiZ5mNgYU1royzRFXPr1NWWUQ==}
+  '@aws-sdk/client-ecr-public@3.1194.0':
+    resolution: {integrity: sha512-uapeCZP3Z932PPEkPsOTiviDwogaS4JvM5EABP53+Kb8iYWH5fW2ZGre2U8sw5h19dCmoX+0trwNnJQcqB66Cw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-ecr@3.1189.0':
-    resolution: {integrity: sha512-Yy5y1MlluHoWGdFmMs7KmD+gqRfEIqbabKO+sn2aHeSGGfVvwmj30u2BP2HTS4fSpPUrrYuBPgfmxv/jdlob4Q==}
+  '@aws-sdk/client-ecr@3.1194.0':
+    resolution: {integrity: sha512-OJJLNgY9DKE0zwsHZcM6jkM4+VMpCzPwxyoVZDavKtaQekdoz1lza6s05VNqo1E4UWQxwuGGIdozuBbIVhfRFQ==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.2':
@@ -942,7 +942,7 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@aws-sdk/client-ecr-public@3.1189.0':
+  '@aws-sdk/client-ecr-public@3.1194.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
@@ -953,7 +953,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-ecr@3.1189.0':
+  '@aws-sdk/client-ecr@3.1194.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
